@@ -12,9 +12,10 @@ Projekt przedstawia kompleksową analizę statystyczną rozkładu cechy (na przy
    * **Mediana ($Me$):** Wartość środkowa dzieląca zbiorowość na pół.
    * **Modalna ($Mo$):** Wartość najczęściej występująca (dominanta).
 2. **Miary zróżnicowania i asymetrii:**
-   * **Odchylenie przeciętne:** Pokazujące średnie odchylenie poszczególnych wartości od średniej arytmetycznej.
+   * **Wariancja i odchylenie standardowe:** Określające przeciętne zróżnicowanie liczby kart kredytowych wokół średniej.
+   * **Współczynnik zmienności:** Wskazujący na umiarkowane względne zróżnicowanie badanej zbiorowości.
    * **Współczynnik asymetrii:** Określający kierunek i siłę skośności rozkładu.
-3. **Wizualizacja danych:**
+4. **Wizualizacja danych:**
    * Stworzenie profesjonalnego **wykresu szpilkowego** przedstawiającego empiryczny rozkład liczebności cechy.
 
 ## Kluczowe wnioski biznesowe
